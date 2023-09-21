@@ -1,0 +1,1 @@
+Only documents or tasks I worked on will be included. For the whole project see the group repository.
